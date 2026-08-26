@@ -56,7 +56,7 @@ public class RestaurantManagementSystem {
         System.out.println("Order Summary");
         System.out.println("---------------");
         System.out.println("Dish: " + dishName);
-        System.out.println("Price: $" + price);
+        System.out.printf("Price: $%.2f", price);
         System.out.println("Discount applied: " + (age < 12 ? "Yes": "No"));
 
         input.close();
